@@ -26,7 +26,7 @@
 
 * Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindnes**s)
 
-### SPRI**NG BREAK (March 14th - March 22nd)
+****SPRING BREAK (March 14th - March 22nd)****
 
 **6th April, 2015**
 * Design a Maze Game for the user to play upon successful completion of the Estimation Game.
