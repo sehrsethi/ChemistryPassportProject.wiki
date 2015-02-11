@@ -1,8 +1,11 @@
 # High Priorities:
 
-1)
-Requirement #3
-Use cases : 4
+1)  
+
+Requirement #3  
+
+Use cases : 4  
+
 Description : Create a simple version of the Estimation game with multiple rounds of the same difficulty level.
 
 **The above requirement must include the following three subrequirements:**
