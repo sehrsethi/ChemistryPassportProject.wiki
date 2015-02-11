@@ -23,7 +23,7 @@ Description : Create a simple version of the Estimation game with multiple round
 
        Requirement #3c  
        Use cases : 4  
-       Description : Verify that the student’s solution for the Estimation Game is correct within the error bars.   
+       Description : Verify that the student’s solution for the Estimation Game is correct within the error bars.                                                                                                                 
 
 3.  
 Requirement #6  
