@@ -100,6 +100,7 @@ Description : Allow administrator to add more kits.
        Description : Allow the administrator to add a new sticker corresponding to the new kit.  
 
 5.  
+5.  
 Requirement #13  
 Use cases : 4  
 Description : Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game.   
