@@ -8,37 +8,37 @@ Requirement #3
 Use cases : 4  
 Description : Create a simple version of the Estimation game with multiple rounds of the same difficulty level.
 
-**The above requirement must include the following three subrequirements:**
+    **The above requirement must include the following three subrequirements:**
 
 
-Requirement #3a 
-Use cases : 4 
-Description : Generate drawings representing trees of two different colors. 
+    Requirement #3a   
+    Use cases : 4   
+    Description : Generate drawings representing trees of two different colors.   
 
 
+    Requirement #3b  
+    Use cases : 4  
+    Description : Generate the grid for the Estimation Game.   
 
-Requirement #3b
-Use cases : 4
-Description : Generate the grid for the Estimation Game. 
 
-Requirement #3c
-Use cases : 4
-Description : Verify that the student’s solution for the Estimation Game is correct within the error bars. 
+    Requirement #3c  
+    Use cases : 4  
+    Description : Verify that the student’s solution for the Estimation Game is correct within the error bars.   
 
-3)
-Requirement #6
-Use cases : 5
-Description : Create a virtual passport for each user.
+3.  
+Requirement #6  
+Use cases : 5  
+Description : Create a virtual passport for each user.  
 
-4)
-Requirement #7
-Use cases : 6
-Description : As each user successfully completes the activity in the kit, put a sticker in the passport.
+4.  
+Requirement #7  
+Use cases : 6  
+Description : As each user successfully completes the activity in the kit, put a sticker in the passport.  
 
-5)
-Requirement #2
-Use cases : 3
-Description : Include instructions in English at every step to inform the user how to complete the activity in the kit.
+5.
+Requirement #2  
+Use cases : 3  
+Description : Include instructions in English at every step to inform the user how to complete the activity in the kit.  
 
 
 # Medium Priorities:
