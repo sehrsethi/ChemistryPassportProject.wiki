@@ -11,19 +11,19 @@ Description : Create a simple version of the Estimation game with multiple round
     **The above requirement must include the following three subrequirements:**
 
 
-    Requirement #3a   
-    Use cases : 4   
-    Description : Generate drawings representing trees of two different colors.   
+       a) Requirement #3a   
+                                 Use cases : 4   
+          Description : Generate drawings representing trees of two different colors.   
 
 
-    Requirement #3b  
-    Use cases : 4  
-    Description : Generate the grid for the Estimation Game.   
+       b) Requirement #3b  
+          Use cases : 4  
+          Description : Generate the grid for the Estimation Game.   
 
 
-    Requirement #3c  
-    Use cases : 4  
-    Description : Verify that the student’s solution for the Estimation Game is correct within the error bars.   
+       c) Requirement #3c  
+          Use cases : 4  
+          Description : Verify that the student’s solution for the Estimation Game is correct within the error bars.   
 
 3.  
 Requirement #6  
