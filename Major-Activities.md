@@ -43,25 +43,25 @@ Description : Include instructions in English at every step to inform the user h
 
 # Medium Priorities:
 
-1)
-Requirement #1
-Use cases : 1
-Description : Create a log in page so that each user will be able to create a separate account. Note that a password is not required.
+1.  
+Requirement #1  
+Use cases : 1  
+Description : Create a log in page so that each user will be able to create a separate account. Note that a password is not required.  
 
-2)
-Requirement #10
-Use cases : 4
-Description : Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindness)
+2.  
+Requirement #10  
+Use cases : 4  
+Description : Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindness)  
 
-3)
-Requirement #9
-Use cases : 6
-Description : Design a Maze Game for the user to play upon successful completion of the Estimation Game. 
+3.  
+Requirement #9  
+Use cases : 6  
+Description : Design a Maze Game for the user to play upon successful completion of the Estimation Game.   
 
-4)
-Requirement #4
-Use cases : 4
-Description : Make the Estimation game adaptable to the grade of the child so that the level of difficulty of the game appropriately challenges the child and most effectively let them learn that skill.
+4.  
+Requirement #4  
+Use cases : 4  
+Description : Make the Estimation game adaptable to the grade of the child so that the level of difficulty of the game appropriately challenges the child and most effectively let them learn that skill.  
 
 # Low Priorities
 
