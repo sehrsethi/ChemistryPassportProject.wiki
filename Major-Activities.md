@@ -85,19 +85,19 @@ Requirement #12
 Use cases : 7  
 Description : Allow administrator to add more kits.  
 
-**The above requirement must include the following three subrequirements:**
+**The above requirement must include the following three subrequirements:**  
 
-Requirement #12a  
-Use cases : 7  
-Description : Add a new page to the passport corresponding to the new kit.  
+       Requirement #12a  
+       Use cases : 7  
+       Description : Add a new page to the passport corresponding to the new kit.  
 
-Requirement #12b  
-Use cases : 7  
-Description : Add a new column corresponding to the new kit to the user database.  
+       Requirement #12b  
+       Use cases : 7  
+       Description : Add a new column corresponding to the new kit to the user database.  
 
-Requirement #12c  
-Use cases : 7  
-Description : Allow the administrator to add a new sticker corresponding to the new kit.  
+       Requirement #12c  
+       Use cases : 7  
+       Description : Allow the administrator to add a new sticker corresponding to the new kit.  
 
 5.  
 Requirement #13  
