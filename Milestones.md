@@ -1,3 +1,6 @@
+
+## High Priorities:
+
 **17th February, 2015:**
 *  Before starting implementation, we need to learn how to embed JApplets in Google Sites.
 
@@ -16,32 +19,32 @@
 * As each user successfully completes the activity in the kit, put a sticker in the passport.
 * Include instructions in English at every step to inform the user how to complete the activity in the kit.
 
-Medium Priorities:
+## Medium Priorities:
 
-14th March, 2015:
-Create a log in page so that each user will be able to create a separate account. Note that a password is not required.
+**14th March, 2015:**
+* Create a log in page so that each user will be able to create a separate account. Note that a password is not required.
 
-Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindness)
+* Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindnes**s)
 
-**SPRING BREAK** (March 14th - March 22nd)
+### SPRI**NG BREAK (March 14th - March 22nd)
 
-6th April, 2015
-Design a Maze Game for the user to play upon successful completion of the Estimation Game.
+**6th April, 2015**
+* Design a Maze Game for the user to play upon successful completion of the Estimation Game.
 
-13th April, 2015
-Make the Estimation game adaptable to the grade of the child so that the level of difficulty of the game appropriately challenges the child and most effectively let them learn that skill.
+**13th April, 2015**
+* Make the Estimation game adaptable to the grade of the child so that the level of difficulty of the game appropriately challenges the child and most effectively let them learn that skill.
 
-18th April, 2015
-Design a new sticker more specific to the kit to act as a reward for the user and make the product more visually appealing.
-Include a tutorial about how to make estimations before the start of the Estimation Game to better teach the child how to make estimations.
+**18th April, 2015**
+* Design a new sticker more specific to the kit to act as a reward for the user and make the product more visually appealing.
+* Include a tutorial about how to make estimations before the start of the Estimation Game to better teach the child how to make estimations.
 
-25th April, 2015
-Allow administrator to delete accounts as necessary.
-Allow administrator to add more kits.
-Add a new page to the passport corresponding to the new kit.
-Add a new column corresponding to the new kit to the user database.
-Allow the administrator to add a new sticker corresponding to the new kit.
-Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game.
+**25th April, 2015**
+* Allow administrator to delete accounts as necessary.
+* Allow administrator to add more kits.
+* Add a new page to the passport corresponding to the new kit.
+* Add a new column corresponding to the new kit to the user database.
+* Allow the administrator to add a new sticker corresponding to the new kit.
+* Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game.
 
-30th April, 2015
-Debug project and put finishing touches!!
+**30th April, 2015**
+* Debug project and put finishing touches!!
