@@ -65,44 +65,44 @@ Description : Make the Estimation game adaptable to the grade of the child so th
 
 # Low Priorities
 
-1)
-Requirement #8
-Use cases : 6
-Description : Design a new sticker more specific to the kit to act as a reward for the user and make the product more visually appealing.
+1.  
+Requirement #8  
+Use cases : 6    
+Description : Design a new sticker more specific to the kit to act as a reward for the user and make the product more visually appealing.  
 
-2)
-Requirement #5
-Use cases : 3
-Description : Include a tutorial about how to make estimations before the start of the Estimation Game to better teach the child how to make estimations.
+2.  
+Requirement #5  
+Use cases : 3  
+Description : Include a tutorial about how to make estimations before the start of the Estimation Game to better teach the child how to make estimations.  
 
-3)
-Requirement #11
-Use cases : 8
-Description : Allow administrator to delete accounts as necessary.
+3.  
+Requirement #11  
+Use cases : 8  
+Description : Allow administrator to delete accounts as necessary.    
 
-4)
-Requirement #12
-Use cases : 7
-Description : Allow administrator to add more kits.
+4.  
+Requirement #12    
+Use cases : 7  
+Description : Allow administrator to add more kits.  
 
 **The above requirement must include the following three subrequirements:**
 
-Requirement #12a
-Use cases : 7
-Description : Add a new page to the passport corresponding to the new kit.
+Requirement #12a  
+Use cases : 7  
+Description : Add a new page to the passport corresponding to the new kit.  
 
-Requirement #12b
-Use cases : 7
-Description : Add a new column corresponding to the new kit to the user database.
+Requirement #12b  
+Use cases : 7  
+Description : Add a new column corresponding to the new kit to the user database.  
 
-Requirement #12c
-Use cases : 7
-Description : Allow the administrator to add a new sticker corresponding to the new kit.
+Requirement #12c  
+Use cases : 7  
+Description : Allow the administrator to add a new sticker corresponding to the new kit.  
 
-5)
-Requirement #13
-Use cases : 4
-Description : Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game. 
+5.  
+Requirement #13  
+Use cases : 4  
+Description : Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game.   
  
 
 
