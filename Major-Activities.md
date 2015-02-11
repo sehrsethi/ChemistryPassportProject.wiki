@@ -1,6 +1,6 @@
 # High Priorities:
 
-1.
+1.  
 Before starting implementation, we need to learn how to embed JApplets in Google Sites.
 
 2.
