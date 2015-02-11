@@ -9,9 +9,7 @@ Description : Create a simple version of the Estimation game with multiple round
 
 
 Requirement #3a
-
 Use cases : 4
-
 Description : Generate drawings representing trees of two different colors. 
 
 
