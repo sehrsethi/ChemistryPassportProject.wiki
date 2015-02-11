@@ -81,12 +81,17 @@ Use cases : 8
 Description : Allow administrator to delete accounts as necessary.    
 
 4.  
+Requirement #13  
+Use cases : 4  
+Description : Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game. 
+
+5.  
 Requirement #12    
 Use cases : 7  
 Description : Allow administrator to add more kits.  
 
-**The above requirement must include the following three subrequirements:**  
-
+**The above requirement must include the following three sub-requirements:**  
+ 
        Requirement #12a  
        Use cases : 7  
        Description : Add a new page to the passport corresponding to the new kit.  
@@ -98,23 +103,4 @@ Description : Allow administrator to add more kits.
        Requirement #12c  
        Use cases : 7  
        Description : Allow the administrator to add a new sticker corresponding to the new kit.  
-
-5.  
-5.  
-Requirement #13  
-Use cases : 4  
-Description : Contact people who might be able to give us permission to reproduce some live images of infested and non-infested trees for the estimation game.   
- 
-
-
-
-
-
-
-
-
-
-
-
-
 
