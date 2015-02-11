@@ -3,7 +3,7 @@
 1.  
 Before starting implementation, we need to learn how to embed JApplets in Google Sites.
 
-2.
+2.  
 Requirement #3  
 Use cases : 4  
 Description : Create a simple version of the Estimation game with multiple rounds of the same difficulty level.
