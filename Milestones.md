@@ -24,7 +24,7 @@
 **14th March, 2015:**
 * Create a log in page so that each user will be able to create a separate account. Note that a password is not required.
 
-* Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindness)
+* Change tree colors so that they are easy to distinguish for users with color-blindness.
 
 __****SPRING BREAK (March 14th - March 22nd)****__
 
