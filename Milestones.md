@@ -6,14 +6,16 @@
 * How to get past security concerns on browsers so that browsers allow Java to run?
 * Can we put a Hello World JApplet up on a regular website?
 * Can we put a Hello World JApplet up on a Google Site page?
-* Can we change this applet on a regular website that it can read a simple file that is on the server?
-* Can we change this applet on a Google site page that it can read a simple file that is on the server?
+* Can we change this applet (embedded on a regular website) so that it can read a simple file that is on the server?
+* Can we change this applet (embedded on a Google site page) so that it can read a simple file that is on the server?
 * Can we write a file to the server from the JApplet?
 
 
 **24th February, 2015:**
-* Generate drawings representing trees of two different colors.
-* Generate the grid for the Estimation Game.
+* Draw the grid for the Estimation Game.
+* Draw shapes representing trees of two different colors so that infested and non-infested trees can be distinguishable.
+* As each tree is created, decide what cell of the grid it should be put in. In this way, we will decide the estimations as we create trees rather than having to calculate the estimations after all the trees are created.
+
 
 **28th February, 2015:**
 * Verify that the student’s solution for the Estimation Game is correct within the error bars.
