@@ -8,6 +8,7 @@
 3. Can we change this applet on a regular website that it can read a simple file that is on the server?
 4. Can we change this applet on a Google site page that it can read a simple file that is on the server?
 5. Can we write a file to the server from the JApplet?
+6. Get past security concerns on browsers so that browsers allow Java to run.
 
 **24th February, 2015:**
 * Generate drawings representing trees of two different colors.
