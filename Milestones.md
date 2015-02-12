@@ -2,13 +2,13 @@
 ## High Priorities:
 
 **17th February, 2015:**
-*  Before starting implementation, we need to learn how to embed JApplets in Google Sites.  
-* * *  How to get past security concerns on browsers so that browsers allow Java to run?
-* * *  Can we put a Hello World JApplet up on a regular website?
-* * *  Can we put a Hello World JApplet up on a Google Site page?
-* * *  Can we change this applet on a regular website that it can read a simple file that is on the server?
-* * *  Can we change this applet on a Google site page that it can read a simple file that is on the server?
-* * * Can we write a file to the server from the JApplet?
+* Before starting implementation, we need to learn how to embed JApplets in Google Sites.  
+* How to get past security concerns on browsers so that browsers allow Java to run?
+* Can we put a Hello World JApplet up on a regular website?
+* Can we put a Hello World JApplet up on a Google Site page?
+* Can we change this applet on a regular website that it can read a simple file that is on the server?
+* Can we change this applet on a Google site page that it can read a simple file that is on the server?
+* Can we write a file to the server from the JApplet?
 
 
 **24th February, 2015:**
