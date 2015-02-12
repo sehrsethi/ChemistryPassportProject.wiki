@@ -24,7 +24,7 @@
 **14th March, 2015:**
 * Create a log in page so that each user will be able to create a separate account. Note that a password is not required.
 
-* Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindnes**s)
+* Generate drawings representing trees such that it is easy to differentiate between the colors of the trees. (To make the product usable to users with color blindness)
 
 __****SPRING BREAK (March 14th - March 22nd)****__
 
@@ -32,7 +32,7 @@ __****SPRING BREAK (March 14th - March 22nd)****__
 * Design a Maze Game for the user to play upon successful completion of the Estimation Game.
 
 **13th April, 2015**
-* Make the Estimation game adaptable to the grade of the child so that the level of difficulty of the game appropriately challenges the child and most effectively let them learn that skill.
+* Make the Estimation game adaptable to the grade of the child so that the level of difficulty of the game appropriately challenges the child and most effectively lets them learn that skill.
 
 **18th April, 2015**
 * Design a new sticker more specific to the kit to act as a reward for the user and make the product more visually appealing.
