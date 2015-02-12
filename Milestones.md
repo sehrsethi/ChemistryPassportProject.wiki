@@ -3,6 +3,11 @@
 
 **17th February, 2015:**
 *  Before starting implementation, we need to learn how to embed JApplets in Google Sites.
+1. Can we put a Hello World JApplet up on a regular website?
+2. Can we put a Hello World JApplet up on a Google Site page?
+3. Can we change this applet on a regular website that it can read a simple file that is on the server?
+4. Can we change this applet on a Google site page that it can read a simple file that is on the server?
+5. Can we write a file to the server from the JApplet?
 
 **24th February, 2015:**
 * Generate drawings representing trees of two different colors.
