@@ -3,4 +3,5 @@
 3. Created simple estimation game where it creates one grid of one difficulty level.
 4. Created simple estimation game where it creates three grid of one difficulty level.
 5. Create user database and save information from sign up and login pages.
+6. The Estimation Game checks the user's answers and also helps them to get the correct answer if they are stuck or confused.
 
