@@ -2,3 +2,5 @@
 * Animate the sticker to be put on the passport. - Humaira
 * The number of rows and columns of the grid should depend on the grade of the user. - Humaira
 * In the sign page, change "Fake Name"to something more fun like "Adventure Name". - Sehr 
+* Add buttons to the passport pages. - Humaira
+* Add new pages to the passport.
