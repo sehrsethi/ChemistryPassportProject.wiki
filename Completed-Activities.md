@@ -5,4 +5,6 @@
 5. Create user database and save information from sign up and login pages.
 6. The Estimation Game checks the user's answers and also helps them to get the correct answer if they are stuck or confused.
 7. The trees in the grid are less dense.
+8. Created an instruction page for the Estimation Game.
+9. Add buttons to the passport so that the user can move back and forth between the pages.
 
