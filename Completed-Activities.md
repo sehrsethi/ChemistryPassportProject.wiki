@@ -7,4 +7,5 @@
 7. The trees in the grid are less dense.
 8. Created an instruction page for the Estimation Game.
 9. Add buttons to the passport so that the user can move back and forth between the pages.
+10. Add Kit Selection Page.
 
