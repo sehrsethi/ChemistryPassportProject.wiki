@@ -2,7 +2,6 @@
 * Update sticker animation. - Humaira, Charlotte, Sehr
 * In the sign page, change "Fake Name"to something more fun like "Adventure Name". - Sehr 
 * Tweak Kit Selection Page when everything is put together. - Sehr, Humaira, Charlotte
-* Add new pages to the passport.
 * Read and write login and sign up information from a remote server. - Sehr, Humaira, Charlotte
 * Put everything together. - Sehr, Humaira, Charlotte
 * Make the grid look prettier. - Sehr, Humaira, Charlotte
