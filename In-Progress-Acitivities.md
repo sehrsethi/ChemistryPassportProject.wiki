@@ -1,6 +1,5 @@
 * Make the "Drag the Beetle" reward game more exciting according to Prof Gomez's specifications (yet to ask her) - Sehr
 * Update sticker animation. - Humaira, Charlotte, Sehr
-* The number of rows and columns of the grid should depend on the grade of the user. - Sehr, Humaira, Charlotte
 * In the sign page, change "Fake Name"to something more fun like "Adventure Name". - Sehr 
 * Tweak Kit Selection Page when everything is put together. - Sehr, Humaira, Charlotte
 * Add new pages to the passport.
