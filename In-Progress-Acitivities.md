@@ -5,5 +5,5 @@
 * Add new pages to the passport.
 * Read and write login and sign up information from a remote server. - Sehr, Humaira, Charlotte
 * Put everything together. - Sehr, Humaira, Charlotte
-* Create a mode for color-blind player. - Sehr, Humaira, Charlotte
+* Make the grid look prettier. - Sehr, Humaira, Charlotte
 * Format instruction page for the Estimation Game.
