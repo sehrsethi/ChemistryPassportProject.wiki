@@ -1,4 +1,3 @@
-* Make the "Drag the Beetle" reward game more exciting according to Prof Gomez's specifications (yet to ask her) - Sehr
 * Update sticker animation. - Humaira, Charlotte, Sehr
 * In the sign page, change "Fake Name"to something more fun like "Adventure Name". - Sehr 
 * Tweak Kit Selection Page when everything is put together. - Sehr, Humaira, Charlotte
@@ -6,3 +5,4 @@
 * Put everything together. - Sehr, Humaira, Charlotte
 * Make the grid look prettier. - Sehr, Humaira, Charlotte
 * Format instruction page for the Estimation Game.
+* Add a method to Passport called goToPage(String pageName) that will take you to the specified page.  The current issue is that it needs both the index of the page as well as the name of the page, so we need to figure out what to do about this.
