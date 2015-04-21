@@ -10,3 +10,5 @@
 10. Add Kit Selection Page.
 11. Grid size changes according to user's grade.
 12. Created color blind mode.
+13. Put everything together.
+14. Put images in build path.
