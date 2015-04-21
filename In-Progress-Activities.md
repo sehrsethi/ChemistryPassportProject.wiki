@@ -1,4 +1,4 @@
 * Update sticker animation. - Humaira, Charlotte, Sehr
 * Make the grid look prettier. - Sehr, Humaira, Charlotte
-* Format instruction page for the Estimation Game.
-* Create cookies so that user progress is recorded and rembered
+* Format instruction page for the Estimation Game. -Humaira, Sehr, Charlotte
+* Create cookies so that user progress is recorded and remembered. -Charlotte, Humaira, Sehr
